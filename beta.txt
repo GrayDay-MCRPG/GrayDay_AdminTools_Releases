@@ -1,0 +1,12 @@
+grayday-update-v1
+channel=beta
+sequence=1
+issued=1796278051
+expires=1796278351
+status=revoked
+commit=-
+sha256=-
+size=0
+minecraft=26.2
+protocol=1
+signature=+owcTl27JeL3dEkfMzW3WalRs2c0N5G/EsJtNpbZMzOA/Mfz3w3tPGYpgeXMOVUC6AEBTQBiyc843xP21OAiDw==
