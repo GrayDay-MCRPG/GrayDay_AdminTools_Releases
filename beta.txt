@@ -1,12 +1,12 @@
 grayday-update-v1
 channel=beta
-sequence=51
-issued=1798322316
-expires=1798408716
+sequence=52
+issued=1798335441
+expires=1798421841
 status=active
 commit=8d7d52ad2dfe0f4c637bf50ecf3570e3af35f4c8
 sha256=c49057338135ae9395f6643ff74ee64d413700ad6efd4bfd70f46f55abddb14a
 size=102466
 minecraft=26.2
 protocol=1
-signature=Ov1vINyK+MQSgAecccq4PpDmZTitZiKggcIRG7BcRRbeRE1Ocg13/N81fSluQDNfnfiMtfVTS/L+hTAFzXV5AA==
+signature=CSMijGitvqA96KjP9LWfKA59h+fATFBk7WxGmD8PCti8reVrKZs2xjJqJeLys+IgkabzYm0bjaAgxA2D21qfBQ==
